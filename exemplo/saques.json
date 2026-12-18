@@ -1,0 +1,88 @@
+{
+ "serves": [
+  {
+   "serve": "pendulum",
+   "spin": "backspin",
+   "placement": "short-forehand",
+   "won": true,
+   "rally": 3
+  },
+  {
+   "serve": "pendulum",
+   "spin": "backspin",
+   "placement": "short-forehand",
+   "won": true,
+   "rally": 5
+  },
+  {
+   "serve": "pendulum",
+   "spin": "topspin",
+   "placement": "long-backhand",
+   "won": false,
+   "rally": 7
+  },
+  {
+   "serve": "pendulum",
+   "spin": "sidespin",
+   "placement": "half-long",
+   "won": true,
+   "rally": 4
+  },
+  {
+   "serve": "reverse-pendulum",
+   "spin": "sidespin",
+   "placement": "short-backhand",
+   "won": true,
+   "rally": 3
+  },
+  {
+   "serve": "reverse-pendulum",
+   "spin": "backspin",
+   "placement": "short-forehand",
+   "won": false,
+   "rally": 6
+  },
+  {
+   "serve": "reverse-pendulum",
+   "spin": "topspin",
+   "placement": "long-forehand",
+   "won": true,
+   "rally": 5
+  },
+  {
+   "serve": "tomahawk",
+   "spin": "topspin",
+   "placement": "long-backhand",
+   "won": true,
+   "rally": 4
+  },
+  {
+   "serve": "tomahawk",
+   "spin": "sidespin",
+   "placement": "half-long",
+   "won": false,
+   "rally": 8
+  },
+  {
+   "serve": "tomahawk",
+   "spin": "backspin",
+   "placement": "short-forehand",
+   "won": true,
+   "rally": 3
+  },
+  {
+   "serve": "backhand",
+   "spin": "backspin",
+   "placement": "short-backhand",
+   "won": true,
+   "rally": 4
+  },
+  {
+   "serve": "backhand",
+   "spin": "topspin",
+   "placement": "long-forehand",
+   "won": false,
+   "rally": 6
+  }
+ ]
+}
